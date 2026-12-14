@@ -31,9 +31,9 @@ A simple and efficient tool to automatically change your IP address using Tor ne
 ## Run without Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/techchipnet/ip-changer.git
-cd ip-changer
-```
+```ip changes 20 times
+in every 7 days
+
 
 2. Make the installation script executable:
 ```bash
